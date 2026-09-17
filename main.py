@@ -25,6 +25,8 @@ from video_creation.final_video import make_final_video
 from video_creation.screenshot_downloader import get_screenshots_of_reddit_posts
 from video_creation.voices import save_text_to_mp3
 
+import utils.transport
+import utils.session
 __VERSION__ = "3.3.0"
 
 print(
